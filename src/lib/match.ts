@@ -93,9 +93,9 @@ export function rankExchangeMatches(
     }
     if (flags.equityOk) {
       reasons.push(
-        equityDelta === 0
-          ? "Equity fully reinvested"
-          : `Requires ${formatDelta(additionalCashNeeded)} more equity to close`,
+        additionalCashNeeded === 0
+          ? "Equity fully covered by sale proceeds"
+          : `Replacement equity is higher — plan on about ${formatDelta(additionalCashNeeded)} additional cash`,
       );
     } else {
       warnings.push(
