@@ -361,9 +361,9 @@ export function ExchangeClient({ initialFromId }: Props) {
                           Structure notes
                         </p>
                         <p className="mt-2 text-sm text-[var(--muted)]">
-                          Value and equity screens look clean for a full deferral
-                          structure — confirm QI timing and identification rules
-                          with counsel.
+                          {match.additionalCashNeeded > 0
+                            ? `Value trades equal or up, but closing needs about ${money(match.additionalCashNeeded)} more equity cash — confirm financing and QI timing with counsel.`
+                            : "Value and equity screens look clean for a full deferral structure — confirm QI timing and identification rules with counsel."}
                         </p>
                       </div>
                     )}

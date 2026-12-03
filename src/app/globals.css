@@ -55,6 +55,11 @@ a {
   text-decoration: none;
 }
 
+.nav-link-active {
+  background: var(--ink);
+  color: #fff !important;
+}
+
 button,
 input,
 select,
