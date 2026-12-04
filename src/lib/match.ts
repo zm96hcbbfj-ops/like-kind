@@ -56,6 +56,10 @@ export function rankExchangeMatches(
     if (value < salePrice) continue;
     if (value > maxValue) continue;
 
+    const cap = propertyCapRate(property);
+    // Min cap rate is a hard filter: exclude below-floor and unknown caps.
+    if (minCap != null && (cap == null || cap < minCap)) continue;
+
     const replacementDebt = num(property.debt_balance);
     const replacementEquity = propertyEquity(property);
     const valueDelta = value - salePrice;
@@ -63,7 +67,6 @@ export function rankExchangeMatches(
     const debtDelta = replacementDebt - debtPayoff;
     const boot = Math.max(0, equity - replacementEquity);
     const additionalCashNeeded = Math.max(0, replacementEquity - equity);
-    const cap = propertyCapRate(property);
 
     const flags = {
       valueOk: value >= salePrice,
@@ -78,7 +81,7 @@ export function rankExchangeMatches(
       stateMatch:
         preferredStates.length === 0 ||
         preferredStates.includes(String(property.state).toUpperCase()),
-      capOk: minCap == null || (cap != null && cap >= minCap),
+      capOk: true,
     };
 
     const reasons: string[] = [];
@@ -115,13 +118,11 @@ export function rankExchangeMatches(
     if (flags.stateMatch && preferredStates.length > 0) {
       reasons.push(`In preferred market: ${property.state}`);
     }
-    if (flags.capOk && cap != null) {
-      reasons.push(`Cap rate ${cap.toFixed(2)}%`);
-    } else if (minCap != null && !flags.capOk) {
-      warnings.push(
-        cap == null
-          ? "Cap rate unavailable vs. your floor"
-          : `Cap rate ${cap.toFixed(2)}% is below your ${minCap.toFixed(2)}% floor`,
+    if (cap != null) {
+      reasons.push(
+        minCap != null
+          ? `Cap rate ${cap.toFixed(2)}% meets your ${minCap.toFixed(2)}% floor`
+          : `Cap rate ${cap.toFixed(2)}%`,
       );
     }
 

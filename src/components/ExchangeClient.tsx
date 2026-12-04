@@ -207,6 +207,9 @@ export function ExchangeClient({ initialFromId }: Props) {
               onChange={(e) => setMinCapRate(e.target.value)}
               placeholder="5.5"
             />
+            <span className="block text-xs text-[var(--muted)]">
+              Hard filter — hides replacements below this floor (or with unknown cap).
+            </span>
           </label>
           <label className="space-y-1.5 md:col-span-2">
             <span className="text-sm font-semibold">
