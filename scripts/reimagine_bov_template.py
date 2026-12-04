@@ -152,9 +152,81 @@ def build_inputs_sheet(wb: Workbook) -> None:
     for col, width in {"A": 34, "B": 18, "C": 4, "D": 28, "E": 18, "F": 4}.items():
         ws.column_dimensions[col].width = width
 
+    ws["A24"] = "One-Page Investment Snapshot"
+    style_section(ws["A24"])
+    ws.merge_cells("A24:F24")
+
+    snapshot_rows = [
+        ("A25", "Units", "B25", "='02_UnitMix'!B15"),
+        ("A26", "Purchase Price", "B26", "='01_Inputs'!B11"),
+        ("A27", "Total Basis (w/ CapEx)", "B27", "='05_Valuation'!B16"),
+        ("A28", "Stabilized NOI", "B28", "='05_Valuation'!B11"),
+        ("A29", "Exit Value", "B29", "='05_Valuation'!B18"),
+        ("A30", "Cash-on-Cash", "B30", "='06_DebtReturns'!B18"),
+        ("A31", "Equity Multiple", "B31", "='06_DebtReturns'!B24"),
+        ("A32", "Levered IRR", "B32", "='06_DebtReturns'!B25"),
+        ("A33", "DSCR", "B33", "='06_DebtReturns'!B26"),
+        ("A34", "Debt Yield", "B34", "='06_DebtReturns'!B27"),
+    ]
+    for l_cell, l_txt, v_cell, v_formula in snapshot_rows:
+        ws[l_cell] = l_txt
+        ws[l_cell].font = Font(bold=True)
+        ws[v_cell] = v_formula
+
+    money_cells = ["B26", "B27", "B28", "B29"]
+    for c in money_cells:
+        money(ws[c])
+    for c in ["B30", "B32", "B34"]:
+        percent(ws[c])
+    for c in ["B31", "B33"]:
+        multiple(ws[c])
+    integer(ws["B25"])
+
+    ws["D25"] = "Comp / Market Context"
+    style_subtle(ws["D25"])
+    ws.merge_cells("D25:E25")
+    ws["D26"] = "Avg Rent Comp $/SF"
+    ws["E26"] = "='07_RentComps'!B17"
+    ws["D27"] = "Avg Sale Comp $/Unit"
+    ws["E27"] = "='08_SaleComps'!B17"
+    ws["D28"] = "Subject Basis / Unit"
+    ws["E28"] = "='05_Valuation'!B21"
+    ws["D29"] = "Sensitivity (Base Cell)"
+    ws["E29"] = "='11_Sensitivity'!D6"
+    for c in ["D26", "D27", "D28", "D29"]:
+        ws[c].font = Font(bold=True)
+    money_one(ws["E26"])
+    money(ws["E27"])
+    money(ws["E28"])
+    multiple(ws["E29"])
+
+    ws["D31"] = "Quick Checks"
+    style_subtle(ws["D31"])
+    ws.merge_cells("D31:E31")
+    ws["D32"] = "DSCR >= 1.20x"
+    ws["E32"] = "=IF(B33>=1.2,\"PASS\",\"REVIEW\")"
+    ws["D33"] = "CoC >= 6%"
+    ws["E33"] = "=IF(B30>=0.06,\"PASS\",\"REVIEW\")"
+    ws["D34"] = "Basis/Unit <= Comp"
+    ws["E34"] = "=IF(E28<=E27,\"PASS\",\"REVIEW\")"
+    for c in ["D32", "D33", "D34"]:
+        ws[c].font = Font(bold=True)
+    for r in [32, 33, 34]:
+        ws.conditional_formatting.add(
+            f"E{r}",
+            FormulaRule(formula=[f'E{r}="PASS"'], fill=PatternFill("solid", fgColor="C6EFCE")),
+        )
+        ws.conditional_formatting.add(
+            f"E{r}",
+            FormulaRule(formula=[f'E{r}="REVIEW"'], fill=PatternFill("solid", fgColor=RED)),
+        )
+
     apply_grid(ws, 4, 8, 1, 5)
     apply_grid(ws, 11, 18, 1, 5)
     apply_grid(ws, 21, 22, 1, 5)
+    apply_grid(ws, 25, 34, 1, 2)
+    apply_grid(ws, 26, 29, 4, 5)
+    apply_grid(ws, 32, 34, 4, 5)
 
 
 def build_unit_mix_sheet(wb: Workbook) -> None:
