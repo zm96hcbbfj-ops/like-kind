@@ -124,14 +124,14 @@ input[type=range]{width:100%;accent-color:var(--teal);margin-top:.6rem;height:24
 .contractor{margin-top:.8rem;font-size:.92rem} .contractor .row{margin-top:.6rem}
 
 .mapwrap{position:relative;height:480px;border-radius:var(--r);overflow:hidden;background:#dfe6e4}
-.mapwrap.tall{height:620px} .map{position:absolute;inset:0}
+.mapwrap.tall{height:620px} .map{position:absolute;inset:0;z-index:0;isolation:isolate}
 .map-msg{position:absolute;inset:0;display:grid;place-items:center;padding:2rem;text-align:center;color:var(--muted)}
 .pin,.dot{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 6px;border-radius:99px;border:2px solid #fff;color:#fff;font-weight:700;font-size:.8rem;background:var(--teal);flex:none}
 .pin{box-shadow:0 2px 6px #0006;cursor:pointer;white-space:nowrap}
 .pin-home{background:var(--gold);color:#1d1305;width:38px;height:38px;font-size:1.1rem;cursor:default;z-index:1}
 .pin-restaurant{background:#c0502e} .pin-transit{background:#2563a8} .pin-attraction{background:#2f7d4f} .pin-dev{background:#6b4fa0}
 .pin-comp{background:var(--deep);border-radius:8px} .pin.on{background:#111;outline:3px solid var(--gold);z-index:3}
-.map-tools{position:absolute;top:10px;left:10px;right:54px;display:flex;flex-wrap:wrap;gap:4px;pointer-events:none}
+.map-tools{position:absolute;z-index:5;top:10px;left:10px;right:54px;display:flex;flex-wrap:wrap;gap:4px;pointer-events:none}
 .map-tools button{pointer-events:auto;border:0;border-radius:6px;background:#fff;box-shadow:0 1px 4px #0005;padding:.4rem .7rem;font-weight:600;font-size:.85rem;min-height:34px}
 .map-tools [aria-pressed=true]{background:var(--deep);color:#fff}
 .routebar{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;margin-top:.7rem;min-height:52px}
