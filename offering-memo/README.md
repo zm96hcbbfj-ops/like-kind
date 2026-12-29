@@ -39,7 +39,7 @@ Open http://localhost:3100. Without `DATABASE_URL`, data is kept in an embedded 
 | --- | --- | --- |
 | Admin page | `ADMIN_PASSWORD` | Required. Choose a long password. In production `/admin` stays locked until it is set. |
 | Database | Postgres via `DATABASE_URL` | Created automatically when published on Grok Build. Elsewhere, use any Postgres host. `npm run build` applies migrations. |
-| Maps | MapLibre, OpenFreeMap tiles, USGS aerial imagery, AWS terrain tiles | None. |
+| Maps | MapLibre, OpenFreeMap tiles, USGS aerial imagery | None. |
 | Walking routes | FOSSGIS OSRM foot router, called only by `npm run routes` | None. Set `ROUTING_URL` to use another OSRM server. |
 
 ## How access and tracking work

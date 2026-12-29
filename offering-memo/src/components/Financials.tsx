@@ -30,10 +30,10 @@ export function RentRoll({ l }: { l: Listing }) {
       </div>
       <div className="tablewrap">
         <table className="stack">
-          <thead><tr><th>Unit</th><th>Type</th><th>SF</th><th>Condition</th><th>Lease end</th><th>Rent basis</th><th className="r">Rent / mo</th><th className="r">$/SF</th><th className="r">Upside</th></tr></thead>
+          <thead><tr><th>Unit</th><th>Type</th><th>SF</th><th>Condition</th><th>Lease end</th><th>Rent basis</th><th className="r">Rent / mo</th><th className="r">$/SF</th><th className="r">Upside left</th></tr></thead>
           <tbody>
             {l.rentRoll.map((u) => {
-              const b = basisOf(u.unit), rent = unitRent(u, b), up = u.marketRent - unitRent(u, "current");
+              const b = basisOf(u.unit), rent = unitRent(u, b), up = u.marketRent - rent;
               return (
                 <tr key={u.unit} className={b === "market" ? "hl" : ""}>
                   <td data-l="Unit"><strong>{u.unit}</strong></td>
@@ -49,12 +49,12 @@ export function RentRoll({ l }: { l: Listing }) {
                   </td>
                   <td data-l="Rent / mo" className="r"><strong>{usd(rent)}</strong></td>
                   <td data-l="$/SF" className="r">{usd2(rent / u.sqft)}</td>
-                  <td data-l="Upside" className="r">{up > 0 ? `+${usd(up)}` : "—"}</td>
+                  <td data-l="Upside left" className="r">{up > 0 ? `+${usd(up)}` : "—"}</td>
                 </tr>
               );
             })}
           </tbody>
-          <tfoot><tr><td colSpan={2}>Total</td><td data-l="Total SF">{num(l.rentRoll.reduce((a, u) => a + u.sqft, 0))}</td><td colSpan={3} className="hide-m" /><td data-l="Total / mo" className="r">{usd(total)}</td><td className="hide-m" /><td data-l="Total upside" className="r">+{usd(mkt - cur)}</td></tr></tfoot>
+          <tfoot><tr><td colSpan={2}>Total</td><td data-l="Total SF">{num(l.rentRoll.reduce((a, u) => a + u.sqft, 0))}</td><td colSpan={3} className="hide-m" /><td data-l="Total / mo" className="r">{usd(total)}</td><td className="hide-m" /><td data-l="Upside left" className="r">{usd(mkt - total)}</td></tr></tfoot>
         </table>
       </div>
       <p className="fine">Vacant units are shown at market rent. As of {date(l.asOf)}.</p>
@@ -113,10 +113,10 @@ function Slider({ label, value, min, max, step, onChange, prefix, suffix }: { la
     <div className="slider">
       <div className="slider-top">
         <span>{label}</span>
-        <label className="numbox">{prefix}<input aria-label={label} type="number" inputMode="decimal" step={step} min={min} max={max}
-          value={draft ?? value} onFocus={() => setDraft(String(value))}
-          onChange={(e) => { setDraft(e.target.value); const n = parseFloat(e.target.value); if (n >= min && n <= max) onChange(n); }}
-          onBlur={() => { const n = parseFloat(draft ?? ""); if (Number.isFinite(n)) onChange(Math.min(max, Math.max(min, n))); setDraft(null); }} />{suffix}</label>
+        <label className="numbox">{prefix}<input aria-label={label} type="text" inputMode="decimal"
+          value={draft ?? value.toLocaleString("en-US")} onFocus={() => setDraft(String(value))} onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
+          onChange={(e) => { setDraft(e.target.value); const n = parseFloat(e.target.value.replace(/,/g, "")); if (n >= min && n <= max) onChange(n); }}
+          onBlur={() => { const n = parseFloat((draft ?? "").replace(/,/g, "")); if (Number.isFinite(n)) onChange(Math.min(max, Math.max(min, n))); setDraft(null); }} />{suffix}</label>
       </div>
       <input type="range" aria-label={`${label} slider`} min={min} max={max} step={step} value={value} onChange={(e) => onChange(+e.target.value)} />
     </div>

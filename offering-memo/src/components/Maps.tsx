@@ -78,7 +78,7 @@ export function Comps({ l }: { l: Listing }) {
                 <div className="row between"><button className="btn" onClick={() => go(-1)}>← Previous</button><button className="btn" onClick={() => go(1)}>Next →</button></div>
               </div>
             </aside>
-          ) : <button className="btn primary flybtn" onClick={() => setSel(cs[0].id)}>Start fly-through</button>}
+          ) : <aside className="compcard pad"><h3>{cs.length} recent sales</h3><p className="muted">Select a pin on the map, or tour the comps one by one.</p><button className="btn primary wide flybtn" onClick={() => setSel(cs[0].id)}>Start fly-through</button><ul className="picklist">{cs.map((x, i) => <li key={x.id}><button onClick={() => setSel(x.id)}><span className="dot pin-comp">{i + 1}</span><span className="grow"><strong>{x.name}</strong><small>{usd(x.price)} · {x.capRate.toFixed(2)}% cap</small></span></button></li>)}</ul></aside>}
         </div>
         <h3 className="sub">Sale comparables</h3>
         <div className="tablewrap"><table className="stack">
@@ -86,7 +86,7 @@ export function Comps({ l }: { l: Listing }) {
           <tbody>
             <tr className="hl"><td data-l="Property"><strong>★ {home.name} (asking)</strong></td><td data-l="Sold">—</td><td data-l="Units" className="r">{l.rentRoll.length}</td><td data-l="Price" className="r">{usd(home.price)}</td><td data-l="$/Unit" className="r">{usd(home.price / l.rentRoll.length)}</td><td data-l="Cap rate" className="r">{pct(statement(l, "current").noi / home.price)}</td><td data-l="Buyer">—</td></tr>
             {cs.map((x, i) => <tr key={x.id} className={x.id === sel ? "sel" : ""}>
-              <td data-l="Property"><button className="link" onClick={() => { setSel(x.id); document.querySelector(".comps3d")?.scrollIntoView({ behavior: "smooth", block: "center" }); }}>{i + 1}. {x.name}</button></td>
+              <td data-l="Property"><button className="link" onClick={() => { setSel(x.id); document.querySelector(".comps3d")?.scrollIntoView({ block: "center" }); }}>{i + 1}. {x.name}</button></td>
               <td data-l="Sold">{date(x.saleDate)}</td><td data-l="Units" className="r">{x.units}</td><td data-l="Price" className="r">{usd(x.price)}</td><td data-l="$/Unit" className="r">{usd(x.price / x.units)}</td><td data-l="Cap rate" className="r">{x.capRate.toFixed(2)}%</td><td data-l="Buyer">{x.buyer}</td></tr>)}
           </tbody>
           <tfoot><tr><td>Comp average</td><td className="hide-m" colSpan={2} /><td data-l="Avg price" className="r">{usd(avg((x) => x.price))}</td><td data-l="Avg $/Unit" className="r">{usd(avg((x) => x.price / x.units))}</td><td data-l="Avg cap" className="r">{avg((x) => x.capRate).toFixed(2)}%</td><td className="hide-m" /></tr></tfoot>

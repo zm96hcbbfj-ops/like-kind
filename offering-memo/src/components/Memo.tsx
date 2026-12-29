@@ -11,6 +11,7 @@ import { Adu, Calculator, Financials, RentRoll } from "./Financials";
 import { Comps, Council, Developments, Neighborhood } from "./Maps";
 import Systems from "./Systems";
 
+const SHORT: Record<string, string> = { details: "Details", adu: "ADUs", systems: "Systems", comps: "Comps", developments: "Pipeline", council: "Council" };
 type Visitor = { name: string; email: string; phone: string };
 const TITLES: Record<RequestType, string> = { tour: "Book a tour", nda: "Request an NDA", loi: "Request an LOI" };
 
@@ -75,7 +76,7 @@ export default function Memo({ listing: l, visitor: v }: { listing: Listing; vis
   const nav = useRef<HTMLElement>(null);
   useEffect(() => {
     const n = nav.current, a = n?.querySelector<HTMLElement>("[aria-current]");
-    if (n && a) n.scrollTo({ left: a.offsetLeft - n.clientWidth / 2 + a.clientWidth / 2, behavior: "smooth" });
+    if (n && a) n.scrollTo({ left: a.offsetLeft - n.clientWidth / 2 + a.clientWidth / 2 });
   }, [active]);
 
   const p = l.property, b = l.broker, n = l.rentRoll.length;
@@ -104,7 +105,7 @@ export default function Memo({ listing: l, visitor: v }: { listing: Listing; vis
               <span className="avatar" title={`${v.name} (${v.email})`}>{v.name[0]?.toUpperCase()}</span>
             </div>
           </div>
-          <nav ref={nav} aria-label="Sections">{sections.map(([id, t]) => <a key={id} href={`#${id}`} aria-current={active === id ? "true" : undefined}>{t}</a>)}</nav>
+          <nav ref={nav} aria-label="Sections">{sections.map(([id, t]) => <a key={id} href={`#${id}`} aria-current={active === id ? "true" : undefined}>{SHORT[id] ?? t}</a>)}</nav>
         </header>
         <main>
           <section id="overview" data-section="overview">

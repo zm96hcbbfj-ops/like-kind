@@ -17,10 +17,6 @@ async function loadStyle(threeD: boolean): Promise<StyleSpecification> {
     type: "raster", tileSize: 256, maxzoom: 16, attribution: "Imagery: USGS The National Map",
     tiles: ["https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}"],
   };
-  style.sources.dem = {
-    type: "raster-dem", tileSize: 256, maxzoom: 14, encoding: "terrarium", attribution: "Terrain: Mapzen, AWS Open Data",
-    tiles: ["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"],
-  };
   const firstSymbol = style.layers.findIndex((l) => l.type === "symbol");
   style.layers.splice(firstSymbol, 0, { id: "aerial", type: "raster", source: "aerial", layout: { visibility: "none" } });
   style.layers = style.layers.map((l) =>
@@ -28,7 +24,6 @@ async function loadStyle(threeD: boolean): Promise<StyleSpecification> {
       ? { ...l, minzoom: 13, paint: { ...l.paint, "fill-extrusion-color": "#d9d2c5", "fill-extrusion-opacity": 0.92,
           "fill-extrusion-height": ["max", 6, ["to-number", ["get", "render_height"], 6]] } }
       : l);
-  style.terrain = { source: "dem", exaggeration: 1.4 };
   style.sky = { "sky-color": "#7fb4e0", "horizon-color": "#e8f1f5", "fog-color": "#e8f1f5", "sky-horizon-blend": 0.6, "horizon-fog-blend": 0.6, "fog-ground-blend": 0.8 };
   return style;
 }
@@ -41,6 +36,7 @@ export default function MapView({ center, pins, selected, onSelect, route, three
   const wrap = useRef<HTMLDivElement>(null);
   const [map, setMap] = useState<{ m: MLMap; lib: Lib } | null>(null);
   const [failed, setFailed] = useState(false);
+  const [drawn, setDrawn] = useState(false);
   const [aerial, setAerial] = useState(false);
   const [orbit, setOrbit] = useState(false);
   const markers = useRef(new Map<string, Marker>());
@@ -64,11 +60,12 @@ export default function MapView({ center, pins, selected, onSelect, route, three
         const mm = new lib.Map({
           container: box.current, style, center: [c.lng, c.lat], zoom: 14.5,
           pitch: threeD ? 62 : 0, bearing: threeD ? -25 : 0, maxPitch: threeD ? 80 : 0,
-          cooperativeGestures: true, attributionControl: { compact: true },
+          cooperativeGestures: true, pixelRatio: Math.min(window.devicePixelRatio, threeD ? 1.5 : 2), attributionControl: { compact: true },
         });
         m = mm;
         mm.addControl(new lib.NavigationControl({ visualizePitch: threeD }), "top-right");
         mm.addControl(new lib.FullscreenControl({ container: wrap.current! }), "top-right");
+        mm.once("styledata", () => { if (!dead) setDrawn(true); });
         mm.on("load", () => {
           if (dead) return;
           mm.addSource("route", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
@@ -78,7 +75,7 @@ export default function MapView({ center, pins, selected, onSelect, route, three
           const home = document.createElement("div");
           home.className = "pin pin-home"; home.textContent = "★"; home.title = "Subject property";
           home.setAttribute("aria-label", "Subject property");
-          new lib.Marker({ element: home, opacityWhenCovered: 1 }).setLngLat([c.lng, c.lat]).addTo(mm);
+          new lib.Marker({ element: home }).setLngLat([c.lng, c.lat]).addTo(mm);
           setMap({ m: mm, lib });
         });
       } catch { if (!dead) setFailed(true); }
@@ -99,7 +96,7 @@ export default function MapView({ center, pins, selected, onSelect, route, three
       el.type = "button"; el.className = `pin pin-${p.tone}`; el.textContent = p.label;
       el.title = p.title; el.setAttribute("aria-label", p.title);
       el.addEventListener("click", (e) => { e.stopPropagation(); pick.current(p.id); });
-      markers.current.set(p.id, new map.lib.Marker({ element: el, opacityWhenCovered: 1, anchor: threeD ? "bottom" : "center" }).setLngLat([p.lng, p.lat]).addTo(map.m));
+      markers.current.set(p.id, new map.lib.Marker({ element: el, anchor: threeD ? "bottom" : "center" }).setLngLat([p.lng, p.lat]).addTo(map.m));
     }
   }, [map, pinKey, threeD]);
 
@@ -112,7 +109,15 @@ export default function MapView({ center, pins, selected, onSelect, route, three
       features: route ? [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: route } }] : [],
     });
     const p = pinsRef.current.find((x) => x.id === selected);
-    if (!p) return;
+    if (!p) {
+      if (!threeD && pinsRef.current.length) {
+        const c = init.current.center;
+        const b = new lib.LngLatBounds([c.lng, c.lat], [c.lng, c.lat]);
+        pinsRef.current.forEach((x) => b.extend([x.lng, x.lat]));
+        m.fitBounds(b, { padding: 60, maxZoom: 16, duration: 700 });
+      }
+      return;
+    }
     if (threeD) {
       m.flyTo({ center: [p.lng, p.lat], zoom: 16.6, pitch: 65, bearing: m.getBearing() + 40, duration: 2200, essential: true });
     } else {
@@ -153,7 +158,7 @@ export default function MapView({ center, pins, selected, onSelect, route, three
   return (
     <div className={`mapwrap${threeD ? " tall" : ""}`} ref={wrap}>
       <div className="map" ref={box} role="region" aria-label={label} />
-      {!map && <div className="map-msg">{failed ? "The map couldn't load on this device. Use the list to see details." : "Loading map…"}</div>}
+      {!drawn && <div className="map-msg">{failed ? "The map couldn't load on this device. Use the list to see details." : "Loading map…"}</div>}
       {threeD && map && (
         <div className="map-tools">
           <button onClick={() => setAerial(!aerial)} aria-pressed={aerial}>{aerial ? "Map" : "Aerial"}</button>
