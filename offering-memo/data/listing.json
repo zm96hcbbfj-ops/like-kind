@@ -1,0 +1,1465 @@
+{
+  "id": "example-north-park-12",
+  "isExample": true,
+  "exampleNotice": "Example listing. The property, financials, comps, buyers, developers, contractors and council items are fictional sample data, and the photos are illustrative.",
+  "asOf": "2026-12-01",
+  "broker": {
+    "name": "Greg Farris",
+    "title": "Commercial Real Estate Broker",
+    "company": "South Coast Commercial",
+    "phone": "(619) 555-0100",
+    "email": "greg@example.com",
+    "license": "DRE #00000000 (placeholder)",
+    "office": "San Diego, California"
+  },
+  "property": {
+    "name": "The Jacaranda Court",
+    "tagline": "12-unit value-add courtyard apartments in the heart of North Park",
+    "address": "3600 Example Street",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92104",
+    "neighborhood": "North Park",
+    "county": "San Diego County",
+    "lat": 32.7448,
+    "lng": -117.1338,
+    "price": 4350000,
+    "description": "The Jacaranda Court is a two-story, 12-unit apartment community arranged around a landscaped courtyard, a short walk from the shops and restaurants of 30th Street and University Avenue. Four units have been renovated, leaving a clear path to grow income as the remaining units turn over. A rear parking area offers room to explore accessory dwelling units.",
+    "details": [
+      {
+        "label": "Year built",
+        "value": "1964"
+      },
+      {
+        "label": "Renovated",
+        "value": "2021 (4 units)"
+      },
+      {
+        "label": "Lot size",
+        "value": "14,200 SF (0.33 acres)"
+      },
+      {
+        "label": "Stories",
+        "value": "2"
+      },
+      {
+        "label": "Construction",
+        "value": "Wood frame, stucco"
+      },
+      {
+        "label": "Parking",
+        "value": "14 surface spaces"
+      },
+      {
+        "label": "Zoning",
+        "value": "RM-3-7"
+      },
+      {
+        "label": "APN",
+        "value": "000-000-00-00"
+      },
+      {
+        "label": "Laundry",
+        "value": "On-site shared"
+      },
+      {
+        "label": "Utilities",
+        "value": "Tenants pay electric and gas"
+      }
+    ],
+    "amenities": [
+      "Landscaped central courtyard",
+      "On-site laundry",
+      "Off-street parking",
+      "Secure gated entry",
+      "Private patios and balconies",
+      "Bike storage"
+    ]
+  },
+  "photos": [
+    {
+      "file": "exterior.jpg",
+      "caption": "Street view at dusk"
+    },
+    {
+      "file": "courtyard.jpg",
+      "caption": "Central courtyard"
+    },
+    {
+      "file": "kitchen.jpg",
+      "caption": "Renovated kitchen"
+    },
+    {
+      "file": "living.jpg",
+      "caption": "Renovated living room"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Built-in rent upside",
+      "text": "In-place rents sit below market, and several leases are month-to-month."
+    },
+    {
+      "title": "Proven renovation premium",
+      "text": "Four renovated units lease near the top of the rent range."
+    },
+    {
+      "title": "Walkable North Park location",
+      "text": "Dining, live music and Balboa Park's northeast edge are all within walking distance."
+    },
+    {
+      "title": "ADU potential",
+      "text": "The rear of the lot may support up to two new accessory dwelling units."
+    },
+    {
+      "title": "Major systems addressed",
+      "text": "The roof and electrical service were replaced within the last decade."
+    },
+    {
+      "title": "Transit access",
+      "text": "Rapid bus service on El Cajon Boulevard connects to downtown San Diego."
+    }
+  ],
+  "rentRoll": [
+    {
+      "unit": "1",
+      "type": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 480,
+      "currentRent": 1750,
+      "marketRent": 2050,
+      "leaseEnd": "Month-to-month",
+      "condition": "Original"
+    },
+    {
+      "unit": "2",
+      "type": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 480,
+      "currentRent": 1995,
+      "marketRent": 2050,
+      "leaseEnd": "2027-08-31",
+      "condition": "Renovated"
+    },
+    {
+      "unit": "3",
+      "type": "1 Bed / 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650,
+      "currentRent": 1895,
+      "marketRent": 2400,
+      "leaseEnd": "Month-to-month",
+      "condition": "Original"
+    },
+    {
+      "unit": "4",
+      "type": "1 Bed / 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650,
+      "currentRent": 2150,
+      "marketRent": 2400,
+      "leaseEnd": "2027-05-31",
+      "condition": "Partial"
+    },
+    {
+      "unit": "5",
+      "type": "1 Bed / 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650,
+      "currentRent": null,
+      "marketRent": 2400,
+      "leaseEnd": "Vacant",
+      "condition": "Renovated"
+    },
+    {
+      "unit": "6",
+      "type": "1 Bed / 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650,
+      "currentRent": 2350,
+      "marketRent": 2400,
+      "leaseEnd": "2027-09-30",
+      "condition": "Renovated"
+    },
+    {
+      "unit": "7",
+      "type": "1 Bed / 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650,
+      "currentRent": 2050,
+      "marketRent": 2400,
+      "leaseEnd": "Month-to-month",
+      "condition": "Original"
+    },
+    {
+      "unit": "8",
+      "type": "1 Bed / 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650,
+      "currentRent": 2275,
+      "marketRent": 2400,
+      "leaseEnd": "2027-03-31",
+      "condition": "Partial"
+    },
+    {
+      "unit": "9",
+      "type": "2 Bed / 1 Bath",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 850,
+      "currentRent": 2495,
+      "marketRent": 3050,
+      "leaseEnd": "Month-to-month",
+      "condition": "Original"
+    },
+    {
+      "unit": "10",
+      "type": "2 Bed / 1 Bath",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 850,
+      "currentRent": 2850,
+      "marketRent": 3050,
+      "leaseEnd": "2027-06-30",
+      "condition": "Partial"
+    },
+    {
+      "unit": "11",
+      "type": "2 Bed / 2 Bath",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 950,
+      "currentRent": 3150,
+      "marketRent": 3350,
+      "leaseEnd": "2027-10-31",
+      "condition": "Renovated"
+    },
+    {
+      "unit": "12",
+      "type": "2 Bed / 2 Bath",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 950,
+      "currentRent": 2795,
+      "marketRent": 3350,
+      "leaseEnd": "2027-04-30",
+      "condition": "Partial"
+    }
+  ],
+  "financials": {
+    "vacancyPct": 4,
+    "otherIncome": [
+      {
+        "label": "Laundry",
+        "current": 7200,
+        "market": 7800
+      },
+      {
+        "label": "Utility reimbursement (RUBS)",
+        "current": 9600,
+        "market": 18000
+      },
+      {
+        "label": "Parking and storage",
+        "current": 3600,
+        "market": 4800
+      }
+    ],
+    "expenses": [
+      {
+        "label": "Property taxes",
+        "current": 50000,
+        "market": 50000
+      },
+      {
+        "label": "Insurance",
+        "current": 11400,
+        "market": 11400
+      },
+      {
+        "label": "Utilities",
+        "current": 19800,
+        "market": 20400
+      },
+      {
+        "label": "Repairs and maintenance",
+        "current": 13200,
+        "market": 12600
+      },
+      {
+        "label": "Property management",
+        "current": 16800,
+        "market": 19200
+      },
+      {
+        "label": "Landscaping and contract services",
+        "current": 6600,
+        "market": 6600
+      },
+      {
+        "label": "General and administrative",
+        "current": 3000,
+        "market": 3000
+      },
+      {
+        "label": "Replacement reserves",
+        "current": 3600,
+        "market": 3600
+      }
+    ],
+    "proForma": {
+      "years": 5,
+      "rentGrowthPct": 3,
+      "expenseGrowthPct": 2.5,
+      "stabilizeInYear": 2
+    },
+    "notes": "Property taxes are estimated at 1.15% of the asking price. The pro forma reaches market rents in year 2. Vacant units are counted at market rent in gross potential rent."
+  },
+  "underwriting": {
+    "downPaymentPct": 35,
+    "interestRatePct": 6.25,
+    "amortizationYears": 30,
+    "rentGrowthPct": 3,
+    "closingCostsPct": 1.5
+  },
+  "adu": {
+    "summary": "The rear parking court and an underused storage room give a buyer two possible paths to add units. California law and the City of San Diego's ADU rules allow accessory units on many multifamily lots, subject to site review.",
+    "options": [
+      {
+        "name": "Detached rear ADU",
+        "type": "1 Bed / 1 Bath",
+        "sqft": 600,
+        "cost": 240000,
+        "monthlyRent": 2350
+      },
+      {
+        "name": "Storage conversion",
+        "type": "Studio",
+        "sqft": 380,
+        "cost": 135000,
+        "monthlyRent": 1950
+      }
+    ],
+    "operatingExpensePct": 25,
+    "considerations": [
+      "Confirm allowable unit count, height and setbacks with the City of San Diego.",
+      "Check utility capacity and fire access before design.",
+      "Replacing parking may affect leasing of existing units."
+    ]
+  },
+  "systems": [
+    {
+      "id": "roof",
+      "name": "Roof",
+      "description": "Low-slope TPO membrane",
+      "installedYear": 2019,
+      "expectedLifeYears": 25,
+      "condition": "Good",
+      "notes": "Membrane and flashing are intact with no active leaks. Minor ponding near the northeast drain.",
+      "repair": "Improve drainage at northeast corner",
+      "estimatedCost": 4500,
+      "contractors": [
+        {
+          "name": "Sample Roofing Co. A",
+          "placeholder": true,
+          "license": "CSLB C-39 #000000 (placeholder)",
+          "phone": "(619) 555-0121",
+          "email": "quotesa@example.com",
+          "note": "Free on-site estimates"
+        },
+        {
+          "name": "Sample Roofing Co. B",
+          "placeholder": true,
+          "license": "CSLB C-39 #000000 (placeholder)",
+          "phone": "(619) 555-0122",
+          "email": "quotesb@example.com",
+          "note": "Multifamily specialist"
+        },
+        {
+          "name": "Sample Roofing Co. C",
+          "placeholder": true,
+          "license": "CSLB C-39 #000000 (placeholder)",
+          "phone": "(619) 555-0123",
+          "email": "quotesc@example.com",
+          "note": "Weekend availability"
+        }
+      ]
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "description": "Original galvanized supply lines, cast iron sewer lateral",
+      "installedYear": 1964,
+      "expectedLifeYears": 60,
+      "condition": "Poor",
+      "notes": "Low pressure in second-floor units and root intrusion in the sewer lateral. A full repipe is recommended.",
+      "repair": "Whole-building repipe and sewer lining",
+      "estimatedCost": 96000,
+      "contractors": [
+        {
+          "name": "Sample Plumbing Co. A",
+          "placeholder": true,
+          "license": "CSLB C-36 #000000 (placeholder)",
+          "phone": "(619) 555-0121",
+          "email": "quotesa@example.com",
+          "note": "Free on-site estimates"
+        },
+        {
+          "name": "Sample Plumbing Co. B",
+          "placeholder": true,
+          "license": "CSLB C-36 #000000 (placeholder)",
+          "phone": "(619) 555-0122",
+          "email": "quotesb@example.com",
+          "note": "Multifamily specialist"
+        },
+        {
+          "name": "Sample Plumbing Co. C",
+          "placeholder": true,
+          "license": "CSLB C-36 #000000 (placeholder)",
+          "phone": "(619) 555-0123",
+          "email": "quotesc@example.com",
+          "note": "Weekend availability"
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "description": "400-amp main service with individual meters",
+      "installedYear": 2017,
+      "expectedLifeYears": 40,
+      "condition": "Excellent",
+      "notes": "Main service and subpanels were replaced. Capacity should be reviewed before adding ADUs.",
+      "repair": "Load study for ADU addition",
+      "estimatedCost": 2500,
+      "contractors": [
+        {
+          "name": "Sample Electric Co. A",
+          "placeholder": true,
+          "license": "CSLB C-10 #000000 (placeholder)",
+          "phone": "(619) 555-0121",
+          "email": "quotesa@example.com",
+          "note": "Free on-site estimates"
+        },
+        {
+          "name": "Sample Electric Co. B",
+          "placeholder": true,
+          "license": "CSLB C-10 #000000 (placeholder)",
+          "phone": "(619) 555-0122",
+          "email": "quotesb@example.com",
+          "note": "Multifamily specialist"
+        },
+        {
+          "name": "Sample Electric Co. C",
+          "placeholder": true,
+          "license": "CSLB C-10 #000000 (placeholder)",
+          "phone": "(619) 555-0123",
+          "email": "quotesc@example.com",
+          "note": "Weekend availability"
+        }
+      ]
+    },
+    {
+      "id": "hvac",
+      "name": "HVAC",
+      "description": "Wall heaters; mini-splits in renovated units",
+      "installedYear": 2004,
+      "expectedLifeYears": 20,
+      "condition": "Fair",
+      "notes": "Wall heaters in eight units are past their typical service life. The four mini-splits are in good shape.",
+      "repair": "Install mini-splits in 8 units",
+      "estimatedCost": 52000,
+      "contractors": [
+        {
+          "name": "Sample Heating & Air Co. A",
+          "placeholder": true,
+          "license": "CSLB C-20 #000000 (placeholder)",
+          "phone": "(619) 555-0121",
+          "email": "quotesa@example.com",
+          "note": "Free on-site estimates"
+        },
+        {
+          "name": "Sample Heating & Air Co. B",
+          "placeholder": true,
+          "license": "CSLB C-20 #000000 (placeholder)",
+          "phone": "(619) 555-0122",
+          "email": "quotesb@example.com",
+          "note": "Multifamily specialist"
+        },
+        {
+          "name": "Sample Heating & Air Co. C",
+          "placeholder": true,
+          "license": "CSLB C-20 #000000 (placeholder)",
+          "phone": "(619) 555-0123",
+          "email": "quotesc@example.com",
+          "note": "Weekend availability"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "p1",
+      "name": "Tribute Pizza",
+      "category": "restaurant",
+      "description": "Neighborhood pizzeria",
+      "lat": 32.74727,
+      "lng": -117.12793,
+      "route": {
+        "distanceMeters": 846,
+        "durationSeconds": 677,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13291, 32.74542],
+          [-117.13283, 32.74542],
+          [-117.13275, 32.74542],
+          [-117.13272, 32.74542],
+          [-117.13272, 32.74539],
+          [-117.13272, 32.74538],
+          [-117.13271, 32.74537],
+          [-117.1327, 32.74537],
+          [-117.13268, 32.74537],
+          [-117.13206, 32.74537],
+          [-117.13203, 32.74537],
+          [-117.13201, 32.74536],
+          [-117.13191, 32.74536],
+          [-117.13183, 32.74536],
+          [-117.1318, 32.74537],
+          [-117.13172, 32.74537],
+          [-117.13123, 32.74537],
+          [-117.13117, 32.74537],
+          [-117.13115, 32.74537],
+          [-117.13112, 32.74537],
+          [-117.13112, 32.74538],
+          [-117.13112, 32.74541],
+          [-117.13109, 32.74541],
+          [-117.13099, 32.7454],
+          [-117.13093, 32.7454],
+          [-117.1309, 32.7454],
+          [-117.1309, 32.74539],
+          [-117.1309, 32.74538],
+          [-117.13089, 32.74537],
+          [-117.13087, 32.74537],
+          [-117.13082, 32.74537],
+          [-117.13021, 32.74537],
+          [-117.1302, 32.74536],
+          [-117.13011, 32.74536],
+          [-117.13, 32.74536],
+          [-117.12999, 32.74537],
+          [-117.12931, 32.74537],
+          [-117.12931, 32.74568],
+          [-117.12929, 32.74568],
+          [-117.12924, 32.74567],
+          [-117.12916, 32.74567],
+          [-117.12915, 32.74568],
+          [-117.12879, 32.74567],
+          [-117.12835, 32.74568],
+          [-117.12833, 32.74567],
+          [-117.12825, 32.74567],
+          [-117.12825, 32.7457],
+          [-117.12825, 32.74734],
+          [-117.12825, 32.74742],
+          [-117.12815, 32.74742],
+          [-117.12793, 32.74742]
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "name": "Mabel's Gone Fishing",
+      "category": "restaurant",
+      "description": "Spanish-inspired seafood",
+      "lat": 32.74678,
+      "lng": -117.13025,
+      "route": {
+        "distanceMeters": 567,
+        "durationSeconds": 454,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13291, 32.74542],
+          [-117.13283, 32.74542],
+          [-117.13275, 32.74542],
+          [-117.13272, 32.74542],
+          [-117.13272, 32.74539],
+          [-117.13272, 32.74538],
+          [-117.13271, 32.74537],
+          [-117.1327, 32.74537],
+          [-117.13268, 32.74537],
+          [-117.13206, 32.74537],
+          [-117.13203, 32.74537],
+          [-117.13201, 32.74536],
+          [-117.13191, 32.74536],
+          [-117.13183, 32.74536],
+          [-117.1318, 32.74537],
+          [-117.13172, 32.74537],
+          [-117.13123, 32.74537],
+          [-117.13117, 32.74537],
+          [-117.13115, 32.74537],
+          [-117.13112, 32.74537],
+          [-117.13112, 32.74538],
+          [-117.13112, 32.74541],
+          [-117.13109, 32.74541],
+          [-117.13099, 32.7454],
+          [-117.13093, 32.7454],
+          [-117.1309, 32.7454],
+          [-117.1309, 32.74539],
+          [-117.1309, 32.74538],
+          [-117.13089, 32.74537],
+          [-117.13087, 32.74537],
+          [-117.13082, 32.74537],
+          [-117.13021, 32.74537],
+          [-117.13021, 32.74539],
+          [-117.1302, 32.74624],
+          [-117.1302, 32.74632],
+          [-117.13011, 32.74632],
+          [-117.13011, 32.74662],
+          [-117.13011, 32.74678]
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "name": "The Lafayette Hotel",
+      "category": "restaurant",
+      "description": "Dining and swim club",
+      "lat": 32.7544,
+      "lng": -117.1407,
+      "route": {
+        "distanceMeters": 1855,
+        "durationSeconds": 1486,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.13365, 32.74577],
+          [-117.13395, 32.74578],
+          [-117.13414, 32.74578],
+          [-117.13467, 32.74577],
+          [-117.13521, 32.74576],
+          [-117.13527, 32.74576],
+          [-117.13568, 32.74576],
+          [-117.13568, 32.7457],
+          [-117.13573, 32.74571],
+          [-117.13581, 32.74571],
+          [-117.13582, 32.7457],
+          [-117.13628, 32.74569],
+          [-117.1367, 32.74569],
+          [-117.13671, 32.74569],
+          [-117.13672, 32.74569],
+          [-117.13673, 32.74568],
+          [-117.13673, 32.74559],
+          [-117.13677, 32.74559],
+          [-117.1368, 32.74559],
+          [-117.13687, 32.74559],
+          [-117.13691, 32.74559],
+          [-117.13691, 32.74569],
+          [-117.13692, 32.74569],
+          [-117.13693, 32.74569],
+          [-117.13695, 32.74569],
+          [-117.13737, 32.74569],
+          [-117.13782, 32.74569],
+          [-117.13784, 32.74569],
+          [-117.13785, 32.74569],
+          [-117.1379, 32.74569],
+          [-117.138, 32.74567],
+          [-117.13801, 32.74569],
+          [-117.13855, 32.74568],
+          [-117.13892, 32.74568],
+          [-117.13894, 32.74567],
+          [-117.139, 32.74567],
+          [-117.13908, 32.74567],
+          [-117.13909, 32.74568],
+          [-117.13996, 32.74568],
+          [-117.13998, 32.74568],
+          [-117.13999, 32.74568],
+          [-117.13999, 32.74568],
+          [-117.14, 32.74569],
+          [-117.14, 32.74571],
+          [-117.14002, 32.74571],
+          [-117.14007, 32.74571],
+          [-117.14015, 32.74571],
+          [-117.14017, 32.74571],
+          [-117.14018, 32.7457],
+          [-117.14018, 32.7457],
+          [-117.14019, 32.74569],
+          [-117.1402, 32.74568],
+          [-117.14024, 32.74568],
+          [-117.14042, 32.74568],
+          [-117.14105, 32.74568],
+          [-117.14106, 32.74568],
+          [-117.14108, 32.74568],
+          [-117.14107, 32.74629],
+          [-117.14107, 32.74734],
+          [-117.14107, 32.74735],
+          [-117.14106, 32.74735],
+          [-117.14108, 32.74737],
+          [-117.14108, 32.74743],
+          [-117.14108, 32.74749],
+          [-117.14106, 32.7475],
+          [-117.14107, 32.74752],
+          [-117.14107, 32.74753],
+          [-117.14107, 32.74757],
+          [-117.14107, 32.74761],
+          [-117.14107, 32.74766],
+          [-117.14107, 32.74834],
+          [-117.14106, 32.74835],
+          [-117.14106, 32.74835],
+          [-117.14107, 32.74836],
+          [-117.14115, 32.74836],
+          [-117.14116, 32.74844],
+          [-117.14128, 32.74845],
+          [-117.14128, 32.74854],
+          [-117.14128, 32.74856],
+          [-117.14128, 32.74875],
+          [-117.14128, 32.74895],
+          [-117.14128, 32.75019],
+          [-117.14128, 32.75031],
+          [-117.14128, 32.75044],
+          [-117.14128, 32.75045],
+          [-117.14128, 32.751],
+          [-117.14128, 32.75208],
+          [-117.14128, 32.75218],
+          [-117.14128, 32.75228],
+          [-117.14129, 32.75395],
+          [-117.14129, 32.75404],
+          [-117.14129, 32.75415],
+          [-117.14128, 32.75444],
+          [-117.14102, 32.75444]
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "name": "University Ave & 30th St stop",
+      "category": "transit",
+      "description": "MTS bus service",
+      "lat": 32.7483,
+      "lng": -117.1299,
+      "route": {
+        "distanceMeters": 767,
+        "durationSeconds": 616,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13294, 32.74566],
+          [-117.13294, 32.74623],
+          [-117.13291, 32.74623],
+          [-117.13282, 32.74623],
+          [-117.13281, 32.74633],
+          [-117.13269, 32.74633],
+          [-117.13203, 32.74632],
+          [-117.13192, 32.74632],
+          [-117.13192, 32.74681],
+          [-117.13192, 32.74728],
+          [-117.13182, 32.74727],
+          [-117.13181, 32.74737],
+          [-117.13181, 32.74741],
+          [-117.13184, 32.74743],
+          [-117.1318, 32.74747],
+          [-117.1314, 32.74746],
+          [-117.13114, 32.74746],
+          [-117.13111, 32.74743],
+          [-117.13108, 32.74745],
+          [-117.131, 32.74745],
+          [-117.131, 32.74748],
+          [-117.131, 32.74769],
+          [-117.131, 32.74786],
+          [-117.13075, 32.74786],
+          [-117.13008, 32.74786],
+          [-117.1301, 32.74811],
+          [-117.13011, 32.74832],
+          [-117.13014, 32.74845],
+          [-117.13001, 32.74845],
+          [-117.1299, 32.74845]
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "name": "El Cajon Blvd Rapid stop",
+      "category": "transit",
+      "description": "Rapid bus to downtown",
+      "lat": 32.7548,
+      "lng": -117.1299,
+      "route": {
+        "distanceMeters": 1489,
+        "durationSeconds": 1191,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13294, 32.74566],
+          [-117.13294, 32.74623],
+          [-117.13291, 32.74623],
+          [-117.13282, 32.74623],
+          [-117.13281, 32.74633],
+          [-117.13269, 32.74633],
+          [-117.13203, 32.74632],
+          [-117.13192, 32.74632],
+          [-117.13192, 32.74681],
+          [-117.13192, 32.74728],
+          [-117.13182, 32.74727],
+          [-117.13181, 32.74737],
+          [-117.13181, 32.74741],
+          [-117.13184, 32.74743],
+          [-117.1318, 32.74747],
+          [-117.1314, 32.74746],
+          [-117.13114, 32.74746],
+          [-117.13111, 32.74743],
+          [-117.13108, 32.74745],
+          [-117.131, 32.74745],
+          [-117.131, 32.74748],
+          [-117.131, 32.74769],
+          [-117.131, 32.74786],
+          [-117.13099, 32.74831],
+          [-117.13099, 32.74841],
+          [-117.13074, 32.74841],
+          [-117.13065, 32.74845],
+          [-117.13075, 32.74851],
+          [-117.13078, 32.74851],
+          [-117.13079, 32.74921],
+          [-117.13079, 32.75034],
+          [-117.1308, 32.75221],
+          [-117.1308, 32.75316],
+          [-117.13082, 32.75409],
+          [-117.13083, 32.75469],
+          [-117.13018, 32.7547],
+          [-117.13018, 32.75481],
+          [-117.13007, 32.75481],
+          [-117.12992, 32.75481],
+          [-117.1299, 32.75481]
+        ]
+      }
+    },
+    {
+      "id": "p6",
+      "name": "The Observatory North Park",
+      "category": "attraction",
+      "description": "Live music venue",
+      "lat": 32.74801,
+      "lng": -117.13128,
+      "route": {
+        "distanceMeters": 597,
+        "durationSeconds": 478,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13294, 32.74566],
+          [-117.13294, 32.74623],
+          [-117.13291, 32.74623],
+          [-117.13282, 32.74623],
+          [-117.13281, 32.74633],
+          [-117.13269, 32.74633],
+          [-117.13203, 32.74632],
+          [-117.13192, 32.74632],
+          [-117.13192, 32.74681],
+          [-117.13192, 32.74728],
+          [-117.13182, 32.74727],
+          [-117.13181, 32.74737],
+          [-117.13181, 32.74741],
+          [-117.13184, 32.74743],
+          [-117.1318, 32.74747],
+          [-117.1314, 32.74746],
+          [-117.1314, 32.74751],
+          [-117.13139, 32.74751],
+          [-117.13137, 32.74751],
+          [-117.13133, 32.7475],
+          [-117.13129, 32.7475],
+          [-117.13126, 32.74751],
+          [-117.13125, 32.74751],
+          [-117.13121, 32.74748],
+          [-117.13117, 32.7475],
+          [-117.13112, 32.74752],
+          [-117.13112, 32.74772],
+          [-117.13111, 32.74773],
+          [-117.13112, 32.74801]
+        ]
+      }
+    },
+    {
+      "id": "p7",
+      "name": "North Park Recreation Center",
+      "category": "attraction",
+      "description": "Park, pool and courts",
+      "lat": 32.751,
+      "lng": -117.13434,
+      "route": {
+        "distanceMeters": 1156,
+        "durationSeconds": 927,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13294, 32.74566],
+          [-117.13294, 32.74623],
+          [-117.13291, 32.74623],
+          [-117.13282, 32.74623],
+          [-117.13281, 32.74633],
+          [-117.13281, 32.74645],
+          [-117.13282, 32.74726],
+          [-117.13282, 32.74737],
+          [-117.13281, 32.74748],
+          [-117.1328, 32.74795],
+          [-117.13279, 32.74805],
+          [-117.13279, 32.74816],
+          [-117.13279, 32.74825],
+          [-117.13279, 32.7483],
+          [-117.13279, 32.74833],
+          [-117.13279, 32.74846],
+          [-117.13287, 32.74846],
+          [-117.13294, 32.7485],
+          [-117.13296, 32.74851],
+          [-117.13326, 32.74851],
+          [-117.13326, 32.75034],
+          [-117.13326, 32.7522],
+          [-117.13375, 32.7522],
+          [-117.13384, 32.7522],
+          [-117.13384, 32.75229],
+          [-117.13394, 32.75227],
+          [-117.13394, 32.75226],
+          [-117.13396, 32.75222],
+          [-117.13401, 32.75207],
+          [-117.13401, 32.75185],
+          [-117.13398, 32.75183],
+          [-117.13398, 32.75164],
+          [-117.13398, 32.75141],
+          [-117.13398, 32.75109],
+          [-117.13398, 32.751]
+        ]
+      }
+    },
+    {
+      "id": "p8",
+      "name": "Morley Field",
+      "category": "attraction",
+      "description": "Sports fields in Balboa Park",
+      "lat": 32.7409,
+      "lng": -117.13908,
+      "route": {
+        "distanceMeters": 938,
+        "durationSeconds": 750,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74424],
+          [-117.13366, 32.74396],
+          [-117.13375, 32.74396],
+          [-117.13412, 32.74396],
+          [-117.13413, 32.74396],
+          [-117.13457, 32.74396],
+          [-117.13464, 32.74396],
+          [-117.13477, 32.74396],
+          [-117.13519, 32.74395],
+          [-117.13522, 32.74395],
+          [-117.13565, 32.74395],
+          [-117.13573, 32.74395],
+          [-117.13586, 32.74395],
+          [-117.13628, 32.74395],
+          [-117.13672, 32.74395],
+          [-117.13674, 32.74395],
+          [-117.13674, 32.74389],
+          [-117.13673, 32.74388],
+          [-117.13674, 32.74387],
+          [-117.13674, 32.74336],
+          [-117.13674, 32.74223],
+          [-117.13673, 32.74222],
+          [-117.13673, 32.74221],
+          [-117.13674, 32.7422],
+          [-117.13682, 32.7422],
+          [-117.13691, 32.7422],
+          [-117.13691, 32.74214],
+          [-117.13691, 32.74207],
+          [-117.13692, 32.74206],
+          [-117.13692, 32.74205],
+          [-117.13692, 32.74204],
+          [-117.13692, 32.74143],
+          [-117.13692, 32.7411],
+          [-117.13692, 32.74107],
+          [-117.13736, 32.74108],
+          [-117.1375, 32.74108],
+          [-117.13766, 32.74108],
+          [-117.13784, 32.74108],
+          [-117.13792, 32.74108],
+          [-117.13799, 32.74108],
+          [-117.13801, 32.74108],
+          [-117.13858, 32.74109],
+          [-117.13893, 32.74109],
+          [-117.13894, 32.74107],
+          [-117.13901, 32.74107],
+          [-117.13901, 32.74101],
+          [-117.13906, 32.74093],
+          [-117.13908, 32.74091],
+          [-117.13908, 32.7409]
+        ]
+      }
+    },
+    {
+      "id": "p9",
+      "name": "North Park Branch Library",
+      "category": "attraction",
+      "description": "Public library",
+      "lat": 32.74727,
+      "lng": -117.12685,
+      "route": {
+        "distanceMeters": 946,
+        "durationSeconds": 757,
+        "path": [
+          [-117.13366, 32.7448],
+          [-117.13366, 32.74528],
+          [-117.1336, 32.74528],
+          [-117.1336, 32.74535],
+          [-117.13359, 32.74537],
+          [-117.13356, 32.74537],
+          [-117.13298, 32.74537],
+          [-117.13296, 32.74537],
+          [-117.13295, 32.74538],
+          [-117.13294, 32.74539],
+          [-117.13294, 32.74542],
+          [-117.13291, 32.74542],
+          [-117.13283, 32.74542],
+          [-117.13275, 32.74542],
+          [-117.13272, 32.74542],
+          [-117.13272, 32.74539],
+          [-117.13272, 32.74538],
+          [-117.13271, 32.74537],
+          [-117.1327, 32.74537],
+          [-117.13268, 32.74537],
+          [-117.13206, 32.74537],
+          [-117.13203, 32.74537],
+          [-117.13201, 32.74536],
+          [-117.13191, 32.74536],
+          [-117.13183, 32.74536],
+          [-117.1318, 32.74537],
+          [-117.13172, 32.74537],
+          [-117.13123, 32.74537],
+          [-117.13117, 32.74537],
+          [-117.13115, 32.74537],
+          [-117.13112, 32.74537],
+          [-117.13112, 32.74538],
+          [-117.13112, 32.74541],
+          [-117.13109, 32.74541],
+          [-117.13099, 32.7454],
+          [-117.13093, 32.7454],
+          [-117.1309, 32.7454],
+          [-117.1309, 32.74539],
+          [-117.1309, 32.74538],
+          [-117.13089, 32.74537],
+          [-117.13087, 32.74537],
+          [-117.13082, 32.74537],
+          [-117.13021, 32.74537],
+          [-117.1302, 32.74536],
+          [-117.13011, 32.74536],
+          [-117.13, 32.74536],
+          [-117.12999, 32.74537],
+          [-117.12931, 32.74537],
+          [-117.12931, 32.74568],
+          [-117.12929, 32.74568],
+          [-117.12924, 32.74567],
+          [-117.12916, 32.74567],
+          [-117.12915, 32.74568],
+          [-117.12879, 32.74567],
+          [-117.12835, 32.74568],
+          [-117.12833, 32.74567],
+          [-117.12825, 32.74567],
+          [-117.12817, 32.74567],
+          [-117.12772, 32.74567],
+          [-117.12727, 32.74567],
+          [-117.12717, 32.74567],
+          [-117.12718, 32.74628],
+          [-117.12717, 32.74672],
+          [-117.12717, 32.74686],
+          [-117.12718, 32.74698],
+          [-117.12717, 32.74733],
+          [-117.12718, 32.74741],
+          [-117.12707, 32.74742],
+          [-117.12685, 32.74742]
+        ]
+      }
+    }
+  ],
+  "saleComps": [
+    {
+      "id": "c1",
+      "name": "Sample Comp: Alder Flats",
+      "address": "3700 Sample Ave",
+      "lat": 32.7495,
+      "lng": -117.1365,
+      "photo": "comp-a.jpg",
+      "price": 5400000,
+      "units": 12,
+      "capRate": 5.1,
+      "buyer": "Example Buyer One LLC",
+      "saleDate": "2026-09-15",
+      "yearBuilt": 1948
+    },
+    {
+      "id": "c2",
+      "name": "Sample Comp: Mesa Lofts",
+      "address": "4100 Sample St",
+      "lat": 32.7525,
+      "lng": -117.1265,
+      "photo": "comp-b.jpg",
+      "price": 7200000,
+      "units": 14,
+      "capRate": 4.8,
+      "buyer": "Example Buyer Two LP",
+      "saleDate": "2026-07-22",
+      "yearBuilt": 2016
+    },
+    {
+      "id": "c3",
+      "name": "Sample Comp: Sage Gardens",
+      "address": "3400 Sample Ave",
+      "lat": 32.7405,
+      "lng": -117.1285,
+      "photo": "comp-c.jpg",
+      "price": 3900000,
+      "units": 10,
+      "capRate": 5.4,
+      "buyer": "Example Family Trust",
+      "saleDate": "2026-06-03",
+      "yearBuilt": 1972
+    },
+    {
+      "id": "c4",
+      "name": "Sample Comp: Arroyo Court",
+      "address": "4200 Sample Ave",
+      "lat": 32.7535,
+      "lng": -117.142,
+      "photo": "comp-a.jpg",
+      "price": 6300000,
+      "units": 16,
+      "capRate": 5.2,
+      "buyer": "Example Capital Partners",
+      "saleDate": "2026-04-18",
+      "yearBuilt": 1956
+    },
+    {
+      "id": "c5",
+      "name": "Sample Comp: Cedar Row",
+      "address": "2900 Sample St",
+      "lat": 32.743,
+      "lng": -117.123,
+      "photo": "comp-b.jpg",
+      "price": 4600000,
+      "units": 10,
+      "capRate": 5,
+      "buyer": "Example Holdings Inc.",
+      "saleDate": "2026-02-27",
+      "yearBuilt": 2008
+    }
+  ],
+  "rentComps": [
+    {
+      "name": "Sample: Palm Terrace",
+      "address": "3800 Sample St",
+      "type": "Studio",
+      "sqft": 500,
+      "rent": 2100,
+      "yearBuilt": 1968,
+      "distanceMiles": 0.3
+    },
+    {
+      "name": "Sample: Alder Flats",
+      "address": "3700 Sample Ave",
+      "type": "1 Bed / 1 Bath",
+      "sqft": 640,
+      "rent": 2375,
+      "yearBuilt": 1948,
+      "distanceMiles": 0.4
+    },
+    {
+      "name": "Sample: Sage Gardens",
+      "address": "3400 Sample Ave",
+      "type": "1 Bed / 1 Bath",
+      "sqft": 700,
+      "rent": 2450,
+      "yearBuilt": 1972,
+      "distanceMiles": 0.4
+    },
+    {
+      "name": "Sample: Mesa Lofts",
+      "address": "4100 Sample St",
+      "type": "1 Bed / 1 Bath",
+      "sqft": 680,
+      "rent": 2650,
+      "yearBuilt": 2016,
+      "distanceMiles": 0.7
+    },
+    {
+      "name": "Sample: Arroyo Court",
+      "address": "4200 Sample Ave",
+      "type": "2 Bed / 1 Bath",
+      "sqft": 880,
+      "rent": 3100,
+      "yearBuilt": 1956,
+      "distanceMiles": 0.8
+    },
+    {
+      "name": "Sample: Cedar Row",
+      "address": "2900 Sample St",
+      "type": "2 Bed / 2 Bath",
+      "sqft": 980,
+      "rent": 3450,
+      "yearBuilt": 2008,
+      "distanceMiles": 0.6
+    }
+  ],
+  "market": {
+    "summary": "North Park is one of central San Diego's most established urban neighborhoods, bordered by Balboa Park and a short drive from downtown, Mission Valley and the Hillcrest medical centers. These figures are illustrative.",
+    "stats": [
+      {
+        "label": "Submarket vacancy",
+        "value": "4.1%"
+      },
+      {
+        "label": "Annual rent growth",
+        "value": "3.2%"
+      },
+      {
+        "label": "Median household income",
+        "value": "$88,000"
+      },
+      {
+        "label": "Renter-occupied homes",
+        "value": "68%"
+      },
+      {
+        "label": "Population within 1 mile",
+        "value": "41,000"
+      },
+      {
+        "label": "Drive to downtown",
+        "value": "10 min"
+      }
+    ],
+    "rentTrend": [
+      {
+        "year": 2021,
+        "rent": 1980
+      },
+      {
+        "year": 2022,
+        "rent": 2160
+      },
+      {
+        "year": 2023,
+        "rent": 2250
+      },
+      {
+        "year": 2024,
+        "rent": 2310
+      },
+      {
+        "year": 2025,
+        "rent": 2370
+      },
+      {
+        "year": 2026,
+        "rent": 2445
+      }
+    ],
+    "employers": [
+      "UC San Diego Health Hillcrest",
+      "Scripps Mercy Hospital",
+      "Naval Medical Center San Diego",
+      "San Diego Zoo",
+      "Downtown San Diego employers"
+    ],
+    "source": "Illustrative sample figures"
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "name": "Sample: University Commons",
+      "developer": "Example Urban Builders",
+      "address": "3000 Sample Blvd",
+      "lat": 32.7488,
+      "lng": -117.125,
+      "status": "Under construction",
+      "certificateOfOccupancy": "2027-09",
+      "unitMix": [
+        {
+          "type": "Studio",
+          "count": 24
+        },
+        {
+          "type": "1 Bed",
+          "count": 48
+        },
+        {
+          "type": "2 Bed",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "name": "Sample: El Cajon Residences",
+      "developer": "Example Coast Development",
+      "address": "2500 Sample Blvd",
+      "lat": 32.7552,
+      "lng": -117.1375,
+      "status": "Approved",
+      "certificateOfOccupancy": "2028-06",
+      "unitMix": [
+        {
+          "type": "1 Bed",
+          "count": 60
+        },
+        {
+          "type": "2 Bed",
+          "count": 40
+        },
+        {
+          "type": "3 Bed",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "name": "Sample: 30th Street Flats",
+      "developer": "Example Infill Group",
+      "address": "4300 Sample St",
+      "lat": 32.752,
+      "lng": -117.13,
+      "status": "In review",
+      "certificateOfOccupancy": "2029-03",
+      "unitMix": [
+        {
+          "type": "Studio",
+          "count": 16
+        },
+        {
+          "type": "1 Bed",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "name": "Sample: Juniper Homes",
+      "developer": "Example Community Housing",
+      "address": "3200 Sample Ave",
+      "lat": 32.7375,
+      "lng": -117.131,
+      "status": "Under construction",
+      "certificateOfOccupancy": "2027-04",
+      "unitMix": [
+        {
+          "type": "1 Bed",
+          "count": 12
+        },
+        {
+          "type": "2 Bed",
+          "count": 12
+        },
+        {
+          "type": "3 Bed",
+          "count": 8
+        }
+      ]
+    }
+  ],
+  "council": {
+    "body": "San Diego City Council",
+    "agendaUrl": "https://sandiego.hylandcloud.com/211agendaonline",
+    "updated": "2026-12-01",
+    "items": [
+      {
+        "title": "Sample ordinance: local cap on annual rent increases",
+        "category": "Rent caps",
+        "voteDate": "2027-01-26",
+        "status": "Scheduled for first reading",
+        "summary": "Fictional proposal to limit yearly rent increases on older multifamily buildings.",
+        "impact": "Could slow the pace of moving in-place rents to market."
+      },
+      {
+        "title": "Sample approval: 30th Street Flats (36 units)",
+        "category": "Pending development",
+        "voteDate": "2027-02-09",
+        "status": "Hearing scheduled",
+        "summary": "Fictional appeal hearing for a five-story mixed-use project.",
+        "impact": "Would add new rental supply about half a mile away."
+      },
+      {
+        "title": "Sample ordinance: ADU limits on multifamily lots",
+        "category": "Zoning",
+        "voteDate": "2027-03-02",
+        "status": "In committee",
+        "summary": "Fictional amendment revising how many ADUs a multifamily parcel may add.",
+        "impact": "Could change the number of ADUs allowed on this site."
+      }
+    ]
+  },
+  "offerProcess": "Tours are by appointment only. Please do not disturb residents. Offers should be submitted on a letter of intent with proof of funds.",
+  "privacyNotice": "South Coast Commercial collects your name, email and phone, and records your visits and the time you spend in each section, to follow up about this and similar properties. A cookie keeps you signed in on this device. Map providers receive standard technical data, such as your IP address, when maps load. Contact us to request deletion.",
+  "disclaimers": [
+    "This offering memorandum is for information only and is not an offer to sell. Any sale is subject to a signed purchase agreement.",
+    "Information comes from sources believed reliable but is not guaranteed. Buyers must independently verify all figures, square footage, zoning and property condition.",
+    "Projections, ADU estimates and calculator results are hypothetical and are not promises of future performance. Nothing here is legal, tax or investment advice.",
+    "Contractor listings are a courtesy. Verify licensing and insurance independently.",
+    "The owner may change the price or withdraw the property at any time. Do not contact residents or visit the property without an appointment."
+  ]
+}
