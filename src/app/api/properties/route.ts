@@ -9,10 +9,14 @@ import {
 } from "@/lib/properties";
 import { SAMPLE_PROPERTIES } from "@/lib/seed";
 import type { PropertyInput } from "@/lib/types";
+import { rememberDeskOwner } from "@/lib/desk";
+import { propertyToCandidate } from "@/lib/candidates";
+import { rescoreCandidate } from "@/lib/alerts";
 
 export async function GET(request: Request) {
   const viewer = await requireViewer(request);
   if (viewer instanceof Response) return viewer;
+  await rememberDeskOwner(viewer.ownerKey);
 
   const properties = await listProperties(viewer.ownerKey);
   return NextResponse.json(
@@ -49,6 +53,8 @@ function bodyToInput(body: Record<string, unknown>): PropertyInput | null {
       body.occupancy_pct as string | number | null,
     ),
     year_built: parseOptionalNumber(body.year_built as string | number | null),
+    units: parseOptionalNumber(body.units as string | number | null),
+    listing_url: String(body.listing_url ?? ""),
     client_name: String(body.client_name ?? ""),
     notes: String(body.notes ?? ""),
     status: String(body.status ?? "inventory"),
@@ -59,6 +65,7 @@ function bodyToInput(body: Record<string, unknown>): PropertyInput | null {
 export async function POST(request: Request) {
   const viewer = await requireViewer(request);
   if (viewer instanceof Response) return viewer;
+  await rememberDeskOwner(viewer.ownerKey);
 
   const body = (await request.json()) as Record<string, unknown>;
 
@@ -74,6 +81,9 @@ export async function POST(request: Request) {
       viewer.ownerKey,
       SAMPLE_PROPERTIES,
     );
+    for (const property of properties) {
+      await rescoreCandidate(viewer.ownerKey, propertyToCandidate(property));
+    }
     return NextResponse.json({ properties }, { headers: privateHeaders });
   }
 
@@ -90,6 +100,9 @@ export async function POST(request: Request) {
       );
     }
     const properties = await createManyProperties(viewer.ownerKey, inputs);
+    for (const property of properties) {
+      await rescoreCandidate(viewer.ownerKey, propertyToCandidate(property));
+    }
     return NextResponse.json({ properties }, { headers: privateHeaders });
   }
 
@@ -101,5 +114,6 @@ export async function POST(request: Request) {
     );
   }
   const property = await createProperty(viewer.ownerKey, input);
+  await rescoreCandidate(viewer.ownerKey, propertyToCandidate(property));
   return NextResponse.json({ property }, { headers: privateHeaders });
 }

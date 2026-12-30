@@ -18,7 +18,7 @@ const body = IBM_Plex_Sans({
 export const metadata: Metadata = {
   title: "LikeKind — 1031 exchange desk",
   description:
-    "Upload commercial property valuations and find financially sensible 1031 exchange replacements.",
+    "Watch 1031 replacement deals, score them against seller criteria, and compare cash flow, debt service, and other uses of equity.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

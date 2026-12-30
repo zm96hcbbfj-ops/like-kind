@@ -63,8 +63,9 @@ export function HomeClient() {
             {viewerName
               ? `${viewerName}, upload the valuations you’ve already done.`
               : "Upload the valuations you’ve already done."}{" "}
-            When a client is ready to sell, find a replacement that makes
-            financial sense for a 1031 exchange.
+            When a client would sell for the right replacement, keep a watchlist
+            running and compare cash flow, NOI, debt service, and other uses of
+            equity.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Link className="btn btn-primary" href="/exchange">
@@ -72,9 +73,15 @@ export function HomeClient() {
             </Link>
             <Link
               className="btn border border-white/25 bg-white/10 text-white hover:bg-white/15"
-              href="/inventory"
+              href="/watchlists"
             >
-              Open valuation book
+              Open watchlists
+            </Link>
+            <Link
+              className="btn border border-white/25 bg-white/10 text-white hover:bg-white/15"
+              href="/alerts"
+            >
+              Review alerts
             </Link>
           </div>
         </div>

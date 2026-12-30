@@ -24,6 +24,7 @@ const empty = {
   square_feet: "",
   occupancy_pct: "",
   year_built: "",
+  units: "",
   client_name: "",
   notes: "",
   status: "inventory",
@@ -60,6 +61,7 @@ export function PropertyForm({ initial, submitLabel, onSubmit }: Props) {
         square_feet: form.square_feet || null,
         occupancy_pct: form.occupancy_pct || null,
         year_built: form.year_built || null,
+        units: form.units || null,
         valuation_date: form.valuation_date || null,
       });
     } catch (err) {
@@ -210,6 +212,15 @@ export function PropertyForm({ initial, submitLabel, onSubmit }: Props) {
             inputMode="decimal"
             value={form.occupancy_pct}
             onChange={(e) => set("occupancy_pct", e.target.value)}
+          />
+        </label>
+        <label className="space-y-1.5">
+          <span className="text-sm font-semibold">Units</span>
+          <input
+            className="field"
+            inputMode="numeric"
+            value={form.units}
+            onChange={(e) => set("units", e.target.value)}
           />
         </label>
         <label className="space-y-1.5">

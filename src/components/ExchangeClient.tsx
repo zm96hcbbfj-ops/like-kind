@@ -379,6 +379,12 @@ export function ExchangeClient({ initialFromId }: Props) {
                     >
                       Open valuation
                     </Link>
+                    <Link
+                      className="btn btn-secondary text-sm"
+                      href={`/analyze?candidate=${encodeURIComponent(`property:${match.property.id}`)}`}
+                    >
+                      Analyze
+                    </Link>
                     <span className="self-center text-xs text-[var(--muted)]">
                       Not tax advice — a desk tool for financial fit screening.
                     </span>
