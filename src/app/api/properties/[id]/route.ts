@@ -7,6 +7,8 @@ import {
   updateProperty,
 } from "@/lib/properties";
 import type { PropertyInput } from "@/lib/types";
+import { propertyToCandidate } from "@/lib/candidates";
+import { rescoreCandidate } from "@/lib/alerts";
 
 type Ctx = { params: Promise<{ id: string }> };
 
@@ -61,6 +63,8 @@ export async function PUT(request: Request, context: Ctx) {
       body.occupancy_pct as string | number | null,
     ),
     year_built: parseOptionalNumber(body.year_built as string | number | null),
+    units: parseOptionalNumber(body.units as string | number | null),
+    listing_url: String(body.listing_url ?? ""),
     client_name: String(body.client_name ?? ""),
     notes: String(body.notes ?? ""),
     status: String(body.status ?? "inventory"),
@@ -73,6 +77,7 @@ export async function PUT(request: Request, context: Ctx) {
       { status: 404, headers: privateHeaders },
     );
   }
+  await rescoreCandidate(viewer.ownerKey, propertyToCandidate(property));
   return NextResponse.json({ property }, { headers: privateHeaders });
 }
 

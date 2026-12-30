@@ -2,15 +2,34 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
 const links = [
   { href: "/", label: "Desk" },
   { href: "/inventory", label: "Valuations" },
   { href: "/exchange", label: "1031 Match" },
+  { href: "/watchlists", label: "Watchlists" },
+  { href: "/deals", label: "Deals" },
+  { href: "/alerts", label: "Alerts" },
+  { href: "/analyze", label: "Analyze" },
 ];
 
 export function AppNav() {
   const pathname = usePathname();
+  const [unread, setUnread] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+    void fetch("/api/alerts?unread=1")
+      .then((res) => res.json())
+      .then((data) => {
+        if (!cancelled) setUnread(Number(data.unread ?? 0));
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [pathname]);
 
   return (
     <header className="app-shell pt-6 pb-4">
@@ -20,7 +39,7 @@ export function AppNav() {
             LikeKind
           </div>
           <p className="mt-1 text-sm text-[var(--muted)]">
-            1031 exchange desk for commercial brokers
+            Always-on 1031 deal desk for commercial brokers
           </p>
         </Link>
         <nav className="flex flex-wrap gap-2">
@@ -40,6 +59,11 @@ export function AppNav() {
                 }`}
               >
                 {link.label}
+                {link.href === "/alerts" && unread > 0 ? (
+                  <span className="ml-1.5 rounded-full bg-[var(--accent)] px-1.5 py-0.5 text-[10px] text-white">
+                    {unread}
+                  </span>
+                ) : null}
               </Link>
             );
           })}
